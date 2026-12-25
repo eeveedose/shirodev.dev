@@ -37,7 +37,7 @@ function PersonalHome() {
             <p>Hello, I am <i>Shiro</i>, also known as <i>Eevee</i>.</p>
             <p>I am a generally quiet person, but I always try to be there for people if I can. I get really attached to people, and can be very push and pull.</p>
             <p>I am heavily interested in psychology, especially the darker aspects of it. This websites <i>blog</i> is a space where I will share my thoughts about these.</p>
-            <p className="spoiler">I most likely will talk about topics such as NSSI, Personality disorders, and other subjects.</p>
+            <p> <span className="spoiler">I most likely will talk about topics such as NSSI, Personality disorders, and other subjects.</span></p>
             <p>I am drawn towards games and music that covers heavy topics, or things that I relate to. Music is my best way of expressing myself.</p>
             <p>&nbsp;</p>
             <p>Some of my interests:</p>
