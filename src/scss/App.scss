@@ -1,0 +1,15 @@
+//! Copyright Eeveedose 2026. All rights reserved.
+html, body, #root {
+    margin: 0;
+    height: 100vh;
+    width: 100%;
+
+    background-color: black;
+    font-family: PixelMPlus;
+    color: white;
+}
+
+@font-face {
+    font-family: PixelMPlus;
+    src: url("/fonts/PixelMplus10-Regular.ttf")
+}
